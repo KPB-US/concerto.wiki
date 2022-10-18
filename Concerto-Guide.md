@@ -7,7 +7,7 @@ Screens can be assigned feeds, which consist of content (images or text uploaded
 
 To assign a feed, select a screen from the screen menu and click on the monitor image. Under graphics field, click Manage next to Subscriptions. From there, you can assign feeds. 
  
-![image](https://user-images.githubusercontent.com/16980554/196555936-d01ed825-3944-4c9c-a5cb-387e26382c2f.png)
+![image](https://user-images.githubusercontent.com/16980554/196556261-abffdc60-7dfa-4e91-85ec-f9612d6d05f0.png)
 
 Templates are also assigned to screens, and they contain the background that shows behind the feed.
 
